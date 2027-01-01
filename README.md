@@ -3,7 +3,7 @@
 **A Marathi village information app for Undale, Karad, Satara, Maharashtra.**
 Verified village notices, water and electricity alerts, emergency numbers, local shop offers and community posts — presented in simple Marathi that every villager can understand.
 
-🔗 **Live app:** https://muse.ai/s/gavsuchana-jr6xw4xbxixsxmzn/YVr8c4UR8wNi5jsT2WZCU-axm9kGbaaJYmZkrZGksBE
+🔗 **Live app:** https://gavsuchana.vercel.app
 👤 **Built by:** [Omkar Shinde](https://omkarshindee-portfolio.vercel.app) — AI/ML student and startup founder
 
 ---
